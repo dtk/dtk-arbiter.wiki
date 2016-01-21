@@ -33,7 +33,7 @@ By running `ps -ef | grep arbiter` you can see if dtk-arbiter service is up and 
 
 **Are messages received and sent?**
 
-Each cycle of message coming to arbiter can be clearly follower via logs, each `request-id` is clearly marked as incoming and outgoing traffic.
+Each cycle of message coming to arbiter can be clearly followed via logs, each `request-id` is clearly marked as incoming and outgoing traffic.
 
 **Where is ActiveMQ configuration?**
 
