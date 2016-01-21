@@ -8,6 +8,7 @@ You can find following log entry:
 `Stomp message ID 'f55c1d0e514f59db8d591cccb8a0a91a' has been registered! Waiting for callback.`
 
 **How do we know if DTK Server message was received?**
+
 You can find following log entry:
 `Heartbeat message recived, and mapped from 'i-dee19c5f' to request ID 'f55c1d0e514f59db8d591cccb8a0a91a'`
 
