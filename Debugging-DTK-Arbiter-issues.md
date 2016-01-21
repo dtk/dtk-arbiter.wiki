@@ -36,7 +36,7 @@ By running `ps -ef | grep arbiter` you can see if dtk-arbiter service is up and 
 
 Each cycle of message coming to arbiter can be clearly followed via logs, each `request-id` is clearly marked as incoming and outgoing traffic.
 
-**Where is ActiveMQ configuration?**
+**Where is DTK-Arbiter's ActiveMQ configuration?**
 
 This can be found `/etc/dtk-arbiter.cfg`
 
