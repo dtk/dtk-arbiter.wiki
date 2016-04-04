@@ -25,4 +25,11 @@ For the security, we are using a combination of public key encryption and [symme
 
 It is very easy to extend current functionality of DTK Arbiter. Workers are run after a message is received, and for us to add new functionality we essentially create new worker or action under [workers](https://github.com/dtk/dtk-arbiter/tree/master/lib/workers). Workers have been separated by their responsibility e.g. docker, ssh, puppet, system, and they allow different actions to be run. Meaning one message can trigger worker (default action), or specific action on a worker. The good example of this is [the system worker](https://github.com/dtk/dtk-arbiter/blob/master/lib/workers/system.rb) which supports multiple actions encapsulated in one worker. 
 
-Request message, mentioned before, specifies `:agent` and `:action`, if `:action` is not provided default action is used. We would specify request `{ agent: :system_agent, action: :get_ps}` to trigger action specified action on system worker. 
+Request message, mentioned before, specifies `:agent` and `:action`, if `:action` is not provided default action is used. We would specify request
+
+    { 
+      agent: :system_agent, 
+      action: :get_ps
+    } 
+
+to trigger action specified action on system worker. 
