@@ -6,10 +6,10 @@ DTK Arbiter is a ruby based service that is run on DTK nodes. DTK Arbiter report
 
 We differentiate between four types of messages used by DTK Arbiter
 
-* Heartbeat message, sent by DTK Arbiter to report that node has been started
-* Pong message, sent from DTK Arbiter to keep STOMP connection alive
-* Request message, sent from DTK Server to DTK Arbiter with instruction on what to run
-* Response message, sent from DTK Arbiter to DTK Server with results of request run
+* **Heartbeat message**, sent by DTK Arbiter to report that node has been started
+* **Pong message**, sent from DTK Arbiter to keep STOMP connection alive
+* **Request message**, sent from DTK Server to DTK Arbiter with instruction on what to run
+* **Response message**, sent from DTK Arbiter to DTK Server with results of request run
 
 ### Flow overview
 
