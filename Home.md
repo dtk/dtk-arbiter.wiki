@@ -33,3 +33,12 @@ Request message, mentioned before, specifies `:agent` and `:action`, if `:action
     } 
 
 to trigger action specified action on system worker. 
+
+### Contribute to DTK Arbiter
+
+We've tried to bring inner workings of DTK Arbiter close with explanations but to best understand it, it would be easiest to use it. You can start DTK Arbiter in `development` mode by running.
+
+    bundle install --with development
+    ruby start.rb --development
+
+You would also message bus with STOMP supported to communicate with running instance of DTK Arbiter. More information on how to setup this connection can be found [here](https://github.com/dtk/dtk-arbiter/blob/master/lib/utils/config.rb). Also available is [cheatsheet](https://github.com/dtk/dtk-arbiter/wiki/Debugging-DTK-Arbiter-issues) for debugging potential DTK Arbiter issues.
