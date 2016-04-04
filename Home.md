@@ -1,6 +1,12 @@
 ### Overview
 
-DTK Arbiter is a ruby based service that is run on DTK nodes. DTK Arbiter reports the state of the nodes and executes workers on them concurarrently. Communication between DTK Server and DTK Arbiter is entirely STOMP based. The design of arbiter is such that allows horizontal scaling where DTK Server's commands are broadcast to all owned nodes. 
+DTK Arbiter is a ruby based service that is run on DTK nodes. DTK Arbiter reports the state of the nodes and executes workers on them concurrently. Communication between DTK Server and DTK Arbiter is entirely STOMP based. The design of arbiter is such that allows horizontal scaling where DTK Server's commands are broadcast to all owned nodes. 
+
+### Flow overview
+
+![Basic Flow](https://github.com/dtk/dtk-arbiter/blob/master/wiki/images/basic_flow.png)
+
+Above diagram shows the order of actions that happen when DTK Server provisions AWS node. As well as DTK Arbiter role in setup and configuration of node.
 
 ### Message types
 
@@ -10,10 +16,6 @@ We differentiate between four types of messages used by DTK Arbiter
 * **Pong message**, sent from DTK Arbiter to keep STOMP connection alive
 * **Request message**, sent from DTK Server to DTK Arbiter with instruction on what to run
 * **Response message**, sent from DTK Arbiter to DTK Server with results of request run
-
-### Flow overview
-
-![Basic Flow](https://github.com/dtk/dtk-arbiter/blob/master/wiki/images/basic_flow.png)
 
 ### Message security
 
